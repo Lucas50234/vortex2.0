@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Gerar APK (debug)", "type": "shell", "command": "./build.sh", "group": "build", "problemMatcher": [] },
+    { "label": "Limpar build", "type": "shell", "command": "buildozer android clean", "problemMatcher": [] }
+  ]
+}
